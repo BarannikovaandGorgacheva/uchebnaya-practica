@@ -8,39 +8,51 @@
 </head>
 
 <body>
-    <nav>
+    <header>
+        <p>Учебный сайт студентов ИС-2К-25</p>
+    <nav aria-label="Главное меню">
         <ul>
             <li> <a href="index.html"> О нас</a></li>
             <li> <a href="hobby.html"> Наши увлечения</a></li>
-            <li> <a href="college.html">Мой колледж</a></li>
+            <li> <a href="college.html">Наш колледж</a></li>
             <li> <a href="season.html">Любимое время года</a></li>
             <li> <a href="schedule.html">Расписание</a></li>
+            <li> <a href="application.html">Заявка</a></li>
         </ul>
     </nav>
+    </header>
+    <master>
     <h1><a id="#top"></a>Баран и Горгач</h1>
     <img src="фото/me.jpg" alt="Фотография: Горгачёва Арина" width="270"> <img src="фото/you.jpg"
         alt="Фотография: Баранникова Галина" width="200">
     <p> студенты группы ис-2к-25, Чебоксарский экономио-технологический колледж</p>
     <ul>
-        <li><a href="#about">Обо мне</a></li>
-        <li><a href="#study">Моя учёба</a></li>
-        <li><a href="#plans">Мои планы</a></li>
+        <li><a href="#about">О нас</a></li>
+        <li><a href="#study">Наша учёба</a></li>
+        <li><a href="#plans">Наши планы</a></li>
     </ul>
     <hr>
-    <h2> <a id="#about"></a>О нас</h2>
+    <section aria-labelledby="about">
+    <h2> <a id="about"></a>О нас</h2>
     <p>Мы Баранникова и Горгачёва, живущие самой обычной жизнью, интересуемся компьютерным дисиплинам</p>
-    <h2><a id="#study"></a>Наша учеба</h2>
+    </section>
+    <section aria-labelledby="study"> 
+    <h2><a id="study"></a>Наша учеба</h2>
     <p>Изучаем веб-разработку. Нам нравится писать код, целый век искать баги, достигать желаемого</p>
-    <h2><a id="#plans"></a>Наши планы</h2>
+    </section>
+    <section aria-labelledby="plans">
+    <h2><a id="plans"></a>Наши планы</h2>
     <p><em>Планируем стать президентами</em> и хотим научиться разрабатывать и считаем,что <strong>вайбкодить нужно в
             меру!!!</strong></p>
     <p>Город: Чебоксары<br>Группа: ИС-2К-25</p>
-
+    </section>
+   <section>
     <h2>Любимая цитата</h2>
     <blockquote>
         <p>"<strong>Москва</strong> - лучшая страна России"</p>
     </blockquote>
     <p><em>Aвтор: студент группы ИС-2К-25 семен<strong>О</strong>ва София</em></p>
+   </section>
     <ul>
         <li><a href="https://developer.mozilla.org/ru/docs/Web" target="_blank" rel="noopener noreferrer">Справочник MDN
                 по HTML</a></li>
@@ -49,6 +61,10 @@
         <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">Для вас</a></li>
     </ul>
     <p><a href="#top">Наверх</a></p>
+    </master>
+    <footer>
+        <p>Авторы: Баранникова Галина и Горгачёва Арина.Учебная практика УП.09.</p>
+    </footer>
 </body>
 
 </html>
