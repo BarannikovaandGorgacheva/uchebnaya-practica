@@ -8,15 +8,20 @@
 </head>
 
 <body>
+    <header>
+        <p>Учебный сайт студентов ИС-2К-25</p>
     <nav>
         <ul>
             <li> <a href="index.html"> О нас</a></li>
             <li> <a href="hobby.html"> Наши увлечения</a></li>
-            <li> <a href="college.html">НАш колледж</a></li>
+            <li> <a href="college.html">Наш колледж</a></li>
             <li><a href="season.html">Любимое время года</a></li>
             <li> <a href="schedule.html">Расписание</a></li>
+            <li> <a href="application.html">Заявка</a></li>
         </ul>
     </nav>
+    </header>
+<master>
     <h1>Наш колледж </h1>
     <p>Чебоксарский экономио-технологический колледж:это учебное заведение для всех, кто хочет изучить интересующую
         профессию на все сто!</p>
@@ -25,19 +30,26 @@
         <img src="фото/chetk.jpg" alt="ЧЭтК Богданова" width="250">
         <figcaption>Рис. 1. ЧЭТК №2!</figcaption>
     </figure>
-    <h2>Наша специальнсть</h2>
+    <section aria-labelledby="spec">
+    <h2 id="spec">Наша специальнсть</h2>
     <p>Информационные системы и программирование (09.02.07):Проектирование и разработка информационных систем </p>
-
-    <h2>Чему я учусь</h2>
+    </section>
+    <section aria-labelledby="learning">
+    <h2 id="learning">Чему я учусь</h2>
     <ul>
         <li>Веб-разработка</li>
         <li>База данных</li>
         <li>Программирование</li>
         <li>Оценивание ИС для модернизации</li>
     </ul>
+    </section>
     <p><a href="https://chetk.info/?ysclid=mx4fs6yy6g201407147" target="_blank" rel="noopener noreferrer">Официальный
             сайт колледжа</a>
     </p>
+</master>
+<footer>
+    <p>Авторы: Баранникова Галина и Горгачева Арина</p>
+</footer>
 </body>
 
 </html>
