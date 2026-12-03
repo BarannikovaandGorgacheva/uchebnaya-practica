@@ -11,7 +11,7 @@
 <body>
     <header>
         <p>Учебный сайт студентов ИС-2К-25</p>
-    <nav aria-label="Главное меню">
+    <nav class="main-nav" aria-label="Главное меню">
         <ul>
             <li> <a href="index.html"> О нас</a></li>
             <li> <a href="hobby.html"> Наши увлечения</a></li>
@@ -21,21 +21,22 @@
             <li> <a href="application.html">Заявка</a></li>
         </ul>
     </nav>
-    </header>
-    <master>
-    <h1><a id="#top"></a>Баран и Горгач</h1>
-    <img src="фото/me.jpg" alt="Фотография: Горгачёва Арина" width="270"> <img src="фото/you.jpg"
+    </header> 
+    <main id="#top">
+    <h1>Баран и Горгач</h1>
+    <figcaption>Горгачева Арина                       Баранникова Галина</figcaption>
+    <img src="фото/me.jpg" alt="Фотография: Горгачёва Арина" width="270">   <img src="фото/you.jpg"
         alt="Фотография: Баранникова Галина" width="200">
-    <p> студенты группы ис-2к-25, Чебоксарский экономио-технологический колледж</p>
-    <ul>
-        <li><a href="#about">О нас</a></li>
-        <li><a href="#study">Наша учёба</a></li>
-        <li><a href="#plans">Наши планы</a></li>
-    </ul>
+    <p class="site-note">студенты группы ис-2к-25, Чебоксарский экономио-технологический колледж></p>
+    
+        <a href="#about">О нас</a></li>
+        <a href="#study">Наша учёба</a></li>
+        <a href="#plans">Наши планы</a></li>
+    
     <hr>
     <section aria-labelledby="about">
     <h2> <a id="about"></a>О нас</h2>
-    <p>Мы Баранникова и Горгачёва, живущие самой обычной жизнью, интересуемся компьютерным дисиплинам</p>
+    <p> Мы Баранникова и Горгачёва, живущие самой обычной жизнью, интересуемся компьютерным дисиплинам</p>
     </section>
     <section aria-labelledby="study"> 
     <h2><a id="study"></a>Наша учеба</h2>
@@ -62,8 +63,8 @@
         <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">Для вас</a></li>
     </ul>
     <p><a href="#top">Наверх</a></p>
-    </master>
-    <footer>
+    </main>
+    <footer  class="page-footer">
         <p>Авторы: Баранникова Галина и Горгачёва Арина.Учебная практика УП.09.</p>
     </footer>
 </body>
